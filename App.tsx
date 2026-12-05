@@ -70,6 +70,7 @@ const EXTERNAL_LINKS = [
   { id: 59, category: 'print2', label: 'RBM Zone Portal', url: 'https://dukang.in/clint_area.php', icon: Printer, description: 'Direct access to the RBM Zone portal for printing and document services.' },
   { id: 65, category: 'print2', label: 'Armitra Print Portal Login', url: 'https://armitra.in/login.php', icon: Printer, description: 'Direct access to the Armitra Print portal for document services.' },
   { id: 70, category: 'print2', label: 'DBW Print Login', url: 'https://dashboardworld.xyz/web/index.php/auth/login.php', icon: Printer, description: 'Direct access to the DBW Print Login portal for professional document services.' },
+  { id: 73, category: 'print2', label: 'SuperFast Login', url: 'https://superfast.run.place/user_login.php', icon: Printer, description: 'Direct access to the SuperFast Login portal for printing and document services.' },
 
   // Online Birth Portal (Tab 6)
   { id: 40, category: 'birth', label: 'AS Birth Server- 2', url: 'https://dc.crsorgi-gov.cc/general-public', icon: FileText, description: 'Public portal for national Civil Registration System birth registration services.' },
@@ -86,6 +87,7 @@ const EXTERNAL_LINKS = [
   { id: 52, category: 'digital-egazette', label: 'DPS e-Services Login', url: 'https://dps.jshtml.xyz/user/login', icon: Globe, description: 'Direct login to the DPS e-Services Portal management system.' },
   { id: 55, category: 'digital-egazette', label: 'DW-World Services Login', url: 'https://dashboardworld.in/web/index.php/auth/login.php', icon: LogIn, description: 'Direct access to the DW-World Services for integrated digital services.' },
   { id: 67, category: 'digital-egazette', label: 'Shyam All In One Login', url: 'https://shyamonlineservices.xyz/web/index.php/login.php', icon: LogIn, description: 'Secure access to the Shyam All In One Login portal.' },
+  { id: 74, category: 'digital-egazette', label: 'LL Reg. Login', url: 'https://axonlife.site/#auth-section', icon: LogIn, description: 'Secure access to the LL Reg. Login portal.' },
   { id: 68, category: 'all-in-one-manual-print', label: 'Manual Print Server- 1', url: 'https://rtps.verrify.in/login.php', icon: LogIn, description: 'Direct access to the Manual Print Server- 1 portal.' },
 ];
 
