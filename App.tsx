@@ -88,6 +88,8 @@ const EXTERNAL_LINKS = [
   { id: 55, category: 'digital-egazette', label: 'DW-World Services Login', url: 'https://dashboardworld.in/web/index.php/auth/login.php', icon: LogIn, description: 'Direct access to the DW-World Services for integrated digital services.' },
   { id: 67, category: 'digital-egazette', label: 'Shyam All In One Login', url: 'https://shyamonlineservices.xyz/web/index.php/login.php', icon: LogIn, description: 'Secure access to the Shyam All In One Login portal.' },
   { id: 74, category: 'digital-egazette', label: 'LL Reg. Login', url: 'https://axonlife.site/#auth-section', icon: LogIn, description: 'Secure access to the LL Reg. Login portal.' },
+  { id: 75, category: 'digital-egazette', label: 'LL Instant Login', url: 'https://csc1.top/login.php', icon: LogIn, description: 'Secure access to the LL Instant Login portal.' },
+  { id: 76, category: 'digital-egazette', label: 'LL Apply Login', url: 'https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do', icon: LogIn, description: 'Secure access to the LL Apply Login portal.' },
   { id: 68, category: 'all-in-one-manual-print', label: 'Manual Print Server- 1', url: 'https://rtps.verrify.in/login.php', icon: LogIn, description: 'Direct access to the Manual Print Server- 1 portal.' },
 ];
 
