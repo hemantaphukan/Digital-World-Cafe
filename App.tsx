@@ -43,7 +43,7 @@ const EXTERNAL_LINKS = [
   // Transport & Travel (Tab 3)
   { id: 1, category: 'transport', label: 'PUCC Fine Check', url: 'https://puc.parivahan.gov.in/puc/views/OnlineFinePayment.xhtml', icon: FileText, description: 'Check and pay pollution-related fines.' },
   { id: 2, category: 'transport', label: 'PUCC Mobile Check', url: 'https://puc.parivahan.gov.in/puc/views/PucCertificateHistory.xhtml', icon: Car, description: 'Check PUCC registration history by vehicle registration number.' },
-  { id: 16, category: 'transport', label: 'Bike & Car Details', url: 'https://vahan.parivahan.gov.in/nrservices/faces/user/citizen/citizenlogin.xhtml', icon: FileSearch, description: 'Access national vehicle registration details.' },
+  { id: 16, category: 'transport', label: 'Vahan eChallan', url: 'https://echallan.parivahan.nic.in/challan/challan-services', icon: FileSearch, description: 'Check and pay vehicle traffic e-Challan online via Parivahan.' },
   { id: 17, category: 'transport', label: 'Train Booking', url: 'https://www.irctc.co.in/nget/train-search', icon: Train, description: 'Official IRCTC Indian Railways ticket portal.' },
   { id: 19, category: 'transport', label: 'Flight Booking', url: 'https://www.skyscanner.co.in/', icon: Plane, description: 'Search for best flight deals via Skyscanner.' },
   { id: 28, category: 'transport', label: 'Vehicle to Mobile Linking', url: 'https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml', icon: Car, description: 'Link your mobile number to your vehicle registration record online.' },
