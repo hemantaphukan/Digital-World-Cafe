@@ -31,6 +31,7 @@ const EXTERNAL_LINKS = [
   { id: 33, category: 'uid-user', label: 'Verify Aadhaar', url: 'https://myaadhaar.uidai.gov.in/verifyAadhaar', icon: ShieldCheck, description: 'Verify any Aadhaar number to check its validity.' },
   { id: 36, category: 'uid-user', label: 'UCL Help Line Login', url: 'https://rsplevels.shop/login.php', icon: ShieldCheck, description: 'Direct access to the UCL Help Line management portal.' },
   { id: 53, category: 'uid-user', label: 'UCL Seva Login', url: 'https://www.prishuuc.info/login.php', icon: ShieldCheck, description: 'Direct access to the UCL Seva UID management portal.' },
+  { id: 77, category: 'uid-user', label: 'UC Client Login', url: 'https://simpleclould.com/login.php', icon: ShieldCheck, description: 'Direct access to the UC Client UID management portal.' },
 
   // Citizen Services (Tab 4)
   { id: 13, category: 'citizen', label: 'PAN-Aadhaar Link', url: 'https://eportal.incometax.gov.in/iec/foservices/#/pre-login/link-aadhaar-status', icon: LinkIcon, description: 'Check Income Tax PAN and Aadhaar linkage status.' },
