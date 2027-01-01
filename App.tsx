@@ -92,6 +92,7 @@ const EXTERNAL_LINKS = [
   { id: 75, category: 'digital-egazette', label: 'LL Instant Login', url: 'https://csc1.top/login.php', icon: LogIn, description: 'Secure access to the LL Instant Login portal.' },
   { id: 76, category: 'digital-egazette', label: 'LL Apply Login', url: 'https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do', icon: LogIn, description: 'Secure access to the LL Apply Login portal.' },
   { id: 78, category: 'digital-egazette', label: 'MH eGazette Login', url: 'https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx', icon: Globe, description: 'Direct access to the MH eGazette search and portal.' },
+  { id: 79, category: 'digital-egazette', label: 'MH eGazette Status Check', url: 'https://egazzete.mahaonline.gov.in/FORMS/CitizenApplicationStatus.aspx?MenuID=1134', icon: Search, description: 'Check citizen application status on the MH eGazette portal.' },
   { id: 68, category: 'all-in-one-manual-print', label: 'Manual Print Server- 1', url: 'https://rtps.verrify.in/login.php', icon: LogIn, description: 'Direct access to the Manual Print Server- 1 portal.' },
 ];
 
